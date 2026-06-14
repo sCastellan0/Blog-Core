@@ -1,0 +1,12 @@
+C:\Users\6003784\source\repos\BlogCoreSolution\BlogCoreSolution.Models\bin\Debug\net10.0\BlogCoreSolution.Models.deps.json
+C:\Users\6003784\source\repos\BlogCoreSolution\BlogCoreSolution.Models\bin\Debug\net10.0\BlogCoreSolution.Models.dll
+C:\Users\6003784\source\repos\BlogCoreSolution\BlogCoreSolution.Models\bin\Debug\net10.0\BlogCoreSolution.Models.pdb
+C:\Users\6003784\source\repos\BlogCoreSolution\BlogCoreSolution.Models\obj\Debug\net10.0\BlogCoreSolution.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\6003784\source\repos\BlogCoreSolution\BlogCoreSolution.Models\obj\Debug\net10.0\BlogCoreSolution.Models.AssemblyInfoInputs.cache
+C:\Users\6003784\source\repos\BlogCoreSolution\BlogCoreSolution.Models\obj\Debug\net10.0\BlogCoreSolution.Models.AssemblyInfo.cs
+C:\Users\6003784\source\repos\BlogCoreSolution\BlogCoreSolution.Models\obj\Debug\net10.0\BlogCoreSolution.Models.csproj.CoreCompileInputs.cache
+C:\Users\6003784\source\repos\BlogCoreSolution\BlogCoreSolution.Models\obj\Debug\net10.0\BlogCoreSolution.Models.dll
+C:\Users\6003784\source\repos\BlogCoreSolution\BlogCoreSolution.Models\obj\Debug\net10.0\refint\BlogCoreSolution.Models.dll
+C:\Users\6003784\source\repos\BlogCoreSolution\BlogCoreSolution.Models\obj\Debug\net10.0\BlogCoreSolution.Models.pdb
+C:\Users\6003784\source\repos\BlogCoreSolution\BlogCoreSolution.Models\obj\Debug\net10.0\ref\BlogCoreSolution.Models.dll
+C:\Users\6003784\source\repos\BlogCoreSolution\BlogCoreSolution.Models\obj\Debug\net10.0\BlogCoreSolution.Models.csproj.AssemblyReference.cache

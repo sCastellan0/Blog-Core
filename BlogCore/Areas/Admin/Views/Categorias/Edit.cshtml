@@ -1,0 +1,57 @@
+﻿@model BlogCoreSolution.Models.Categoria
+@{
+    ViewData["Title"] = "Editar Categorías";
+}
+
+<br />
+<br />
+
+<h2 class="text-center">Editar Categorías</h2>
+
+<div class="row justify-content-center">
+    <div class="col-md-6 col-lg-5 border p-4">
+
+        <form method="POST" asp-action="Edit">
+
+            <div asp-validation-summary="All" class="text-danger mb-3"></div>
+
+            <div class="form-group row mb-4">
+                <div class="col-4">
+                    <label asp-for="Nombre"></label>
+                </div>
+                <div class="col-8">
+                    <input asp-for="Nombre" class="form-control" placeholder="Ingresa el nombre de categoría" />
+                    <span asp-validation-for="Nombre" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="form-group row mb-4">
+                <div class="col-4">
+                    <label asp-for="Orden"></label>
+                </div>
+                <div class="col-8">
+                    <input asp-for="Orden" class="form-control" placeholder="Ingresa el orden de categoría" />
+                    <span asp-validation-for="Orden" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <div class="col">
+                    <button type="submit" class="btn btn-primary form-control">Editar</button>
+                </div>
+
+                <div class="col">
+                    <a asp-action="Index" class="btn btn-success form-control">Volver atrás</a>
+                </div>
+            </div>
+
+        </form>
+
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        <partial name="_ValidationScriptsPartial" />
+    }
+}

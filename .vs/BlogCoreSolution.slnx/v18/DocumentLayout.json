@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "A:\\CLASSROOM\\Blog\\BlogCoreSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2FFE1F2C-2B47-4356-8B10-A9D9B71ACC68}|BlogCore\\BlogCore.csproj|a:\\classroom\\blog\\blogcoresolution\\blogcore\\wwwroot\\js\\categorias.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2FFE1F2C-2B47-4356-8B10-A9D9B71ACC68}|BlogCore\\BlogCore.csproj|solutionrelative:blogcore\\wwwroot\\js\\categorias.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "categorias.js",
+              "DocumentMoniker": "A:\\CLASSROOM\\Blog\\BlogCoreSolution\\BlogCore\\wwwroot\\js\\categorias.js",
+              "RelativeDocumentMoniker": "BlogCore\\wwwroot\\js\\categorias.js",
+              "ToolTip": "A:\\CLASSROOM\\Blog\\BlogCoreSolution\\BlogCore\\wwwroot\\js\\categorias.js",
+              "RelativeToolTip": "BlogCore\\wwwroot\\js\\categorias.js",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAE8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-17T10:59:37.761Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
